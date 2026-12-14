@@ -35,13 +35,19 @@ Upon completing this course, our goal is for you to be able to:
 
 # Peer Tutoring
 
+TBA
+
+<!--
 | Sunday         | Monday         | Tuesday       | Wednesday      | Thursday
 |----------------|----------------|---------------|----------------|--------- 
 | Luke 6-8       | Vincent 7-9    | Meem 6-8      | Leigh 6-8      | Rachel 7-9   | 
+-->
 
 # In-Class Code
 
+TBA
 
+<!--
 | Date | Topic | Code |
 |:----:|------||-----||
 | W 26 Aug | Java Intro | [Main.java]({{site.baseurl}}/code/FirstDay/Main.java) |
@@ -65,6 +71,7 @@ Upon completing this course, our goal is for you to be able to:
 |  |  | [LightsOutGUI.fxml]({{site.baseurl}}/inclass/LightsOutGUI2026F/LightsOutGUI.fxml) | 
 |  |  | [LightsOutApp.java]({{site.baseurl}}/inclass/LightsOutGUI2026F/LightsOutApp.java) | 
 | M 19 Oct | Animation Model Example | [LightsOut]({{site.baseurl}}/inclass/LightsOut2026.zip) | 
+-->
 
 <!--
 | M 9 Feb | Enums | [Currency.java]({{site.baseurl}}/inclass/Currency.java) | 
@@ -309,11 +316,13 @@ From the four projects, 27 total credits are available:
 * To earn an A in the course, a student will:
   * Complete the course survey.
   * Achieve **Advanced** in all three categories
+  * Abundant Participation in Classroom Activities
   * No more than one unexcused absence
 * To earn a B in the course, a student will:
   * Complete the course survey.
   * Achieve at least **Intermediate** in all three categories.
   * Achieve **Advanced** in at least one category.
+  * Active Participation in Classroom Activities
   * No more than two unexcused absences
 * To earn a C in the course, a student will:
   * Complete the course survey
@@ -322,5 +331,6 @@ From the four projects, 27 total credits are available:
     * **Advanced** in at least one category.
     * **Intermediate** in at least two categories.
   * No more than three unexcused absences
+  * Participation in Classroom Activities
 * To earn a D in the course, a student will:
   * Achieve at least **Basic** in all three categories.

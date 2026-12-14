@@ -3,7 +3,7 @@ layout: work
 type: Project
 num: 1
 worktitle: Arrays
-designdue: September 18th
+designdue: February 5th
 ---
 
 ## Overview

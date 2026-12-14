@@ -3,6 +3,7 @@ layout: work
 type: Project
 num: 2
 worktitle: JavaFX GUIs
+designdue: February 26th
 ---
 
 ## Overview
@@ -43,7 +44,7 @@ piece of Java you might need.
 ## Design Idea
 
 To help you make progress on your project, you will need to submit a design idea 
-via email on or before March 6th. This design idea should be at least two sentences,
+via email on or before {{page.designdue}}. This design idea should be at least two sentences,
 discussing your plan for the project. You will receive feedback and approval of your 
 design idea within 1 day.
 

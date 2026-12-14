@@ -3,8 +3,8 @@ layout: work
 type: Project
 num: 4
 worktitle: Final Project
-designdue: Friday, April 24
-finaldue: Friday, May 8th, 8:30-11:30am
+designdue: Friday, April 16th
+finaldue: Friday, May 7th, 9:00am
 ---
 
 ## Description
