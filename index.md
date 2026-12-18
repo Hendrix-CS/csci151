@@ -118,7 +118,7 @@ for a demonstration of understanding. There are three types of formative assessm
 
 | #  | Name | Assessment Type | 
 |:--:|------| ----------------| 
-|0 | [Survey](https://docs.google.com/forms/d/e/1FAIpQLSe4AM1ePv0m4hrfe5MJpcfFv97GFVKjb36tRm1WlvM4SfEOaA/viewform) | n/a |
+|0 | [Survey](https://forms.gle/Dfs7ku8Q27fZ3TE7A) | n/a |
 |1 | [Eating Candy]({{site.baseurl}}/homework/candy.html) | Java Programming |
 |2 | [Planting a Garden]({{site.baseurl}}/homework/garden.html) | Java Programming |
 |3 | [Memory Diagrams]({{site.baseurl}}/homework/memory.html) | Problem Solving |
