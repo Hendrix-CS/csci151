@@ -37,4 +37,4 @@ return the string `"Needs Water!"`. Otherwise return `"Nothing but Dirt..."`.
 
 Also, write a `Main` class that includes a `public static void main(String[] args)` method that fully tests and demonstrates that your class is working.
 
-eel free to use IntelliJ to test your code. Be ready to demonstrate your program to the instructor by the due date.
+Feel free to use IntelliJ to test your code. Be ready to demonstrate your program to the instructor by the due date.

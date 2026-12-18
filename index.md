@@ -160,7 +160,6 @@ using unit tests.
 |10 | [Binary Search Trees]({{site.baseurl}}/labs/binarysearchtrees.html) 
 |11 | [Red-Black Trees]({{site.baseurl}}/labs/red_black_insert.html)       
 |12 | [Playing Tic-Tac-Toe]({{site.baseurl}}/labs/tic-tac-toe.html)       
-|D  | Final Project design day                                              
 |P  | Final Project work day                                              
 
 Each lab consists of a series of milestones. At the start of each lab, you will 

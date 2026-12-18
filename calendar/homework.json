@@ -7,6 +7,6 @@
     {"title": "FA 6: Sorting!!",         "start": "2027-03-15", "end": "2027-03-19T00:00:01"},
     {"title": "FA 7: Big O",             "start": "2027-03-29", "end": "2027-04-02T00:00:01"},
     {"title": "FA 8: Trees",             "start": "2027-04-05", "end": "2027-04-09T00:00:01"},
-    {"title": "FA 9: Rotations",         "start": "2027-04-12", "end": "2027-04-16T00:00:01"},
+    {"title": "FA 9: Red Black Trees",   "start": "2027-04-12", "end": "2027-04-16T00:00:01"},
     {"title": "FA 10: Hash Tables",      "start": "2027-04-19", "end": "2027-04-23T00:00:01"}
 ]
