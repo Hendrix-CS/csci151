@@ -306,7 +306,7 @@ From the 12 labs, 24 total credits are available:
 **Remember**: For an absence to be **excused**, the student must discuss the 
 circumstances with the lab instructor prior to missing the lab.
 
-### Projects
+### All Projects
 From the four projects, 27 total credits are available:
 * **Basic**: Earn 12 project credits
 * **Intermediate**: Earn 19 project credits

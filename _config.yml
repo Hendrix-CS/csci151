@@ -48,10 +48,10 @@ navigation:
     url: '#schedule'
   - title: Coursework
     subfolderitems:
-      - page: Labs
-        url: '#labs'
       - page: Formative Assessment
         url: '#hw'
+      - page: Labs
+        url: '#labs'
       - page: Skills Projects
         url: '#projects'
       - page: Final Project
